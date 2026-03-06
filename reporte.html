@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Rendimiento Académico</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Lexend',sans-serif;
+background:#f8fafc;
+}
+
+.tabla-scroll{
+max-height:250px;
+overflow-y:auto;
+}
+
+</style>
+
+</head>
+
+
+<body class="text-slate-800">
+
+<main class="max-w-7xl mx-auto px-6 py-8">
+
+<h1 class="text-3xl font-bold mb-8">
+Dashboard de Rendimiento Académico
+</h1>
+
+
+<!-- TARJETAS PRINCIPALES -->
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+
+<div class="bg-white p-6 rounded-xl shadow">
+<p class="text-slate-500 text-sm">Promedio General</p>
+<h2 class="text-3xl font-bold">7.62</h2>
+</div>
+
+
+<div class="bg-white p-6 rounded-xl shadow">
+
+<p class="text-slate-500 text-sm mb-3">
+Materias con Mayor Reprobación
+</p>
+
+<div class="tabla-scroll">
+
+<table class="w-full text-left">
+
+<thead>
+<tr class="text-slate-500 text-sm">
+<th>Materia</th>
+<th>Reprobación %</th>
+</tr>
+</thead>
+
+<tbody>
+
+    <tr>
+        <td class="px-6 py-3">Estadística</td>
+        <td class="px-6 py-3">45.24%</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Física</td>
+        <td class="px-6 py-3">42.86%</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Algoritmos</td>
+        <td class="px-6 py-3">39.13%</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Base de Datos</td>
+        <td class="px-6 py-3">38.71%</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Cálculo</td>
+        <td class="px-6 py-3">26.47%</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Programación</td>
+        <td class="px-6 py-3">25.71%</td>
+    </tr>
+    
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+
+<div class="bg-white p-6 rounded-xl shadow">
+
+<p class="text-slate-500 text-sm mb-3">
+Estudiantes en Riesgo
+</p>
+
+<div class="tabla-scroll">
+
+<table class="w-full text-left">
+
+<thead>
+<tr class="text-slate-500 text-sm">
+<th>ID</th>
+<th>Promedio</th>
+</tr>
+</thead>
+
+<tbody>
+
+    <tr>
+        <td class="px-6 py-3">10</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">18</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.8</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">22</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.0</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">26</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.0</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">31</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.3</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">38</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">41</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.8</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">49</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.7</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">55</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.4</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">61</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.0</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">65</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.1</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">75</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.9</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">86</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.7</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">88</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.7</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">99</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.3</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">104</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">120</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.9</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">125</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">127</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.3</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">133</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.2</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">141</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.2</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">145</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.8</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">148</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.1</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">156</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.6</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">160</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.7</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">168</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">170</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.3</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">191</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.5</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">194</td>
+        <td class="px-6 py-3 text-red-600 font-bold">5.8</td>
+    </tr>
+    
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- PROMEDIO POR CARRERA -->
+
+<div class="bg-white p-6 rounded-xl shadow mb-8">
+
+<h3 class="text-xl font-bold mb-4">
+Promedio por Carrera
+</h3>
+
+<div class="tabla-scroll">
+
+<table class="w-full text-left">
+
+<thead>
+<tr class="text-slate-500 text-sm">
+<th>Carrera</th>
+<th>Promedio</th>
+</tr>
+</thead>
+
+<tbody>
+
+    <tr>
+        <td class="px-6 py-3">Ingeniería Civil</td>
+        <td class="px-6 py-3">7.77</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Ingeniería Industrial</td>
+        <td class="px-6 py-3">7.76</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Ingeniería en Computación</td>
+        <td class="px-6 py-3">7.48</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">Ingeniería Mecánica</td>
+        <td class="px-6 py-3">7.38</td>
+    </tr>
+    
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+
+
+<!-- PROMEDIO POR SEMESTRE -->
+
+<div class="bg-white p-6 rounded-xl shadow">
+
+<h3 class="text-xl font-bold mb-4">
+Promedio por Semestre
+</h3>
+
+<div class="tabla-scroll">
+
+<table class="w-full text-left">
+
+<thead>
+<tr class="text-slate-500 text-sm">
+<th>Semestre</th>
+<th>Promedio</th>
+</tr>
+</thead>
+
+<tbody>
+
+    <tr>
+        <td class="px-6 py-3">1</td>
+        <td class="px-6 py-3">7.87</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">2</td>
+        <td class="px-6 py-3">6.9</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">3</td>
+        <td class="px-6 py-3">8.0</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">4</td>
+        <td class="px-6 py-3">7.23</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">5</td>
+        <td class="px-6 py-3">7.72</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">6</td>
+        <td class="px-6 py-3">7.37</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">7</td>
+        <td class="px-6 py-3">7.66</td>
+    </tr>
+    
+    <tr>
+        <td class="px-6 py-3">8</td>
+        <td class="px-6 py-3">7.78</td>
+    </tr>
+    
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</main>
+
+</body>
+
+</html>

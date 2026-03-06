@@ -1,4 +1,4 @@
-Código de Python
+Código de Python y HTML
 
 Equipo  
 -Sofía Martínez Casasola  
